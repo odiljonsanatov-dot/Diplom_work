@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="../src/media.css">
+  <link rel="shortcut icon" href="https://play-lh.googleusercontent.com/U7c8CS_OGx2JvhQQoM6eR1KfeE8oDFevhujKQIeJX-TiXKVVlmbZOawj9rOBG_PE8LWYF2eAJ-UqifK7-Kw-2Zw" type="image/x-icon">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Favourites</title>
+</head>
+
+<body>
+  <header class="header">
+    <div class="logo">
+      <img src="../src/assets/img/logo.png" alt="Uzum Market">
+    </div>
+
+    <button class="catalog-btn">Каталог</button>
+
+    <div class="search-overlay" id="searchOverlay"></div>
+
+    <div class="search-wrapper">
+      <div class="search-container">
+        <input type="text" id="searchInput" placeholder="Искать товары">
+        <div class="search-icon"><img src="../src/assets/img/loop.png" alt=""></div>
+
+        <ul class="search-dropdown" id="dropdown">
+        </ul>
+      </div>
+    </div>
+
+    <nav class="user-nav">
+      <a id="openLoginBtn" href="#">👤 Шахзод</a>
+      <a class="fav" href="#">Избранное</a>
+      <a class="basket" href="#">Корзина <span><img src="../src/assets/img/num-3.png" alt=""></span></a>
+    </nav>
+  </header>
+
+  <!-- LOGIN MODAL -->
+  <div class="overlay hidden" id="overlay">
+    <div class="modal" role="dialog" aria-modal="true">
+
+      <button class="close-btn" id="closeBtn" aria-label="Закрыть">✕</button>
+
+      <div class="phone-screen" id="phoneScreen">
+        <div class="logo-area">
+          <img src="../src/assets/img/logo.png">
+          <span class="logo-text">uzum<span>ID</span></span>
+        </div>
+        <h1 class="modal-title">Войти в Uzum Market</h1>
+        <div class="input-wrapper">
+          <input class="phone-input" id="phoneInput" type="tel"
+            placeholder="+998 00 000-00-00" maxlength="17"
+            inputmode="numeric" autocomplete="tel"/>
+          <div class="msg error" id="phoneError"></div>
+        </div>
+        <button class="cta-btn" id="getCodeBtn">
+          <span class="btn-text">Получить код</span>
+          <div class="spinner"></div>
+        </button>
+        <p class="footer-text">
+          Продолжая, я соглашаюсь с
+          <a href="#">политикой обработки персональных данных</a> и
+          <a href="#">офертой Uzum ID</a>
+        </p>
+        <a class="what-link" href="#">Что такое Uzum ID?</a>
+      </div>
+
+      <div class="otp-screen" id="otpScreen">
+        <button class="back-btn" id="backBtn">← Назад</button>
+        <div class="logo-area">
+          <svg class="logo-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="20" cy="20" r="20" fill="#7C3AED"/>
+            <path d="M13 15v7a7 7 0 0014 0v-7" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="20" cy="12" r="2.5" fill="#fff"/>
+          </svg>
+          <span class="logo-text">uzum<span>ID</span></span>
+        </div>
+        <h1 class="modal-title">Введите код</h1>
+        <p class="otp-subtitle">Код отправлен на <strong id="phonePlaceholder"></strong></p>
+        <div class="otp-boxes" id="otpBoxes">
+          <input class="otp-box" maxlength="1" inputmode="numeric" type="text"/>
+          <input class="otp-box" maxlength="1" inputmode="numeric" type="text"/>
+          <input class="otp-box" maxlength="1" inputmode="numeric" type="text"/>
+          <input class="otp-box" maxlength="1" inputmode="numeric" type="text"/>
+        </div>
+        <div class="msg error" id="otpError"></div>
+        <button class="cta-btn" id="verifyBtn" disabled>
+          <span class="btn-text">Подтвердить</span>
+          <div class="spinner"></div>
+        </button>
+        <p class="resend-row">
+          Не получили код?
+          <button class="resend-btn" id="resendBtn" disabled>Отправить снова (60с)</button>
+        </p>
+      </div>
+
+      <div class="success-screen" id="successScreen">
+        <div class="success-icon">✅</div>
+        <div class="success-title">Вы вошли!</div>
+        <div class="success-sub">Добро пожаловать в Uzum Market</div>
+      </div>
+
+    </div>
+  </div>
+
+  <main>
+    <div class="container">
+      <div class="box">
+        <h1>Ваше Избранное</h1>
+
+        <div class="favorites-container">
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="../src/media.css">
+  <link rel="shortcut icon" href="https://play-lh.googleusercontent.com/U7c8CS_OGx2JvhQQoM6eR1KfeE8oDFevhujKQIeJX-TiXKVVlmbZOawj9rOBG_PE8LWYF2eAJ-UqifK7-Kw-2Zw" type="image/x-icon">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Карточка товара</title>
+</head>
+
+<body>
+
+  <header class="header">
+    <div class="logo">
+      <img src="../src/assets/img/logo.png" alt="Uzum Market">
+    </div>
+
+    <button class="catalog-btn">Каталог</button>
+
+    <div class="search-overlay" id="overlay"></div>
+
+    <div class="search-wrapper">
+      <div class="search-container">
+        <input type="text" id="searchInput" placeholder="Искать товары">
+        <div class="search-icon"><img src="../src/assets/img/loop.png" alt=""></div>
+        <ul class="search-dropdown" id="dropdown"></ul>
+      </div>
+    </div>
+
+    <nav class="user-nav">
+      <a class="login" href="#">👤 Профиль</a>
+      <a class="fav" href="#">Избранное</a>
+      <a class="basket" href="#">Корзина <span><img src="../src/assets/img/num-3.png" alt=""></span></a>
+    </nav>
+  </header>
+
+  <div class="product-card-section">
+
+    <div class="product-gallery-container">
+      <div class="thumbnails-column">
+        <div class="thumb active">
+          <img src="../src/assets/img/tide1.png" alt="">
+        </div>
+        <div class="thumb">
+          <img src="../src/assets/img/tide1.png" alt="">
+        </div>
+        <div class="thumb">
+          <img src="../src/assets/img/tide1.png" alt="">
+        </div>
+        <div class="thumb">
+          <img src="../src/assets/img/tide1.png" alt="">
+        </div>
+        <div class="thumb">
+          <img src="../src/assets/img/tide1.png" alt="">
+        </div>
+      </div>
+
+      <div class="main-image-display">
+        <button class="nav-arrow prev-arrow" aria-label="Назад">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#555" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="15 18 9 12 15 6"></polyline>
+          </svg>
+        </button>
+
+        <img src="../src/assets/img/tide1.png" alt="Главное изображение" class="main-img">
+
+        <button class="nav-arrow next-arrow" aria-label="Вперед">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#555" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </button>
+
+        <div class="pagination-dots">
+          <span class="dot active"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-info-container">
+      <h1 class="product-title">Стиральный порошок Tide, Color Lenor Touch, автомат, 3 кг</h1>
+
+      <div class="price-block">
+        <p class="current-price">230 000 сум</p>
+        <span class="old-price">245 000 сум</span>
+      </div>
+
+      <div class="quantity-selector">
+        <button class="qty-btn minus">-</button>
+        <input type="number" class="qty-input" value="1" min="1">
+        <button class="qty-btn plus">+</button>
+      </div>
+
+      <hr class="divider">
+
+      <p class="product-description">
+        Высококачественный стиральный порошок для безупречной чистоты вашего белья. Защищает яркость цветных тканей, эффективно удаляет даже стойкие пятна и дарит вещам длительную свежесть и мягкость благодаря добавлению кондиционера Lenor.
+      </p>
+
+      <div class="action-buttons">
+        <button class="btn add-to-cart">Добавить в корзину</button>
+        <button class="btn add-to-favorites">Добавить в избранное</button>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <div class="container">
+      <div class="box">
+        <h2>Описание товара</h2>
+        <p>Стиральный порошок Tide Lenor Touch подходит для использования в стиральных машинах любого типа. Сочетание
+          очищающего эффекта порошка и смягчающего эффекта Lenor делает вещи безупречно чистыми, нежными и свежими.
+          Стирайте согласно рекомендациям на ярлыках текстильных изделий. Рекомендованный режим стирки — от 20 минут при
+          температуре воды 30'C и выше. Обратите внимание: порошок не предназначен для стирки изделий из шерсти и шелка.</p>
+      </div>
+    </div>
+  </main>
+
+  <main>
+    <div class="const">
+      <div class="product-section">
+        <h2 class="section-title">Популярное</h2>
+
+        <div class="products-grid">
+          <div class="product-card">
+            <div class="image-wrapper">
+              <img src="../src/assets/img/tide1.png" alt="Товар" class="product-image">
+              <button class="wishlist-btn" aria-label="Добавить в избранное">
+                <img class="heart-btn" src="../src/assets/img/heart-act.png" alt="">
+              </button>
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Стиральный порошок Tide, Color Lenor Touch, автомат, 3 кг</h3>
+              <span class="old-price">245 000 сум</span>
+              <div class="price-row">
+                <span class="current-price">230 000 сум</span>
+                <button class="cart-btn" aria-label="В корзину">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#222" stroke-width="2">
+                    <circle cx="9" cy="21" r="1"></circle>
+                    <circle cx="20" cy="21" r="1"></circle>
+                    <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="image-wrapper">
+              <img src="../src/assets/img/tide1.png" alt="Товар" class="product-image">
+              <button class="wishlist-btn" aria-label="Добавить в избранное">
+                <img class="heart-btn" src="../src/assets/img/heart-act.png" alt="">
+              </button>
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Стиральный порошок Tide, Color Lenor Touch, автомат, 3 кг</h3>
+              <span class="old-price">245 000 сум</span>
+              <div class="price-row">
+                <span class="current-price">230 000 сум</span>
+                <button class="cart-btn" aria-label="В корзину">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#222" stroke-width="2">
+                    <circle cx="9" cy="21" r="1"></circle>
+                    <circle cx="20" cy="21" r="1"></circle>
+                    <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="image-wrapper">
+              <img src="../src/assets/img/tide1.png" alt="Товар" class="product-image">
+              <button class="wishlist-btn" aria-label="Добавить в избранное">
+                <img class="heart-btn" src="../src/assets/img/heart-act.png" alt="">
+              </button>
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Стиральный порошок Tide, Color Lenor Touch, автомат, 3 кг</h3>
+              <span class="old-price">245 000 сум</span>
+              <div class="price-row">
+                <span class="current-price">230 000 сум</span>
+                <button class="cart-btn" aria-label="В корзину">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#222" stroke-width="2">
+                    <circle cx="9" cy="21" r="1"></circle>
+                    <circle cx="20" cy="21" r="1"></circle>
+                    <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="image-wrapper">
+              <img src="../src/assets/img/tide1.png" alt="Товар" class="product-image">
+              <button class="wishlist-btn" aria-label="Добавить в избранное">
+                <img class="heart-btn" src="../src/assets/img/heart-act.png" alt="">
+              </button>
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Стиральный порошок Tide, Color Lenor Touch, автомат, 3 кг</h3>
+              <span class="old-price">245 000 сум</span>
+              <div class="price-row">
+                <span class="current-price">230 000 сум</span>
+                <button class="cart-btn" aria-label="В корзину">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#222" stroke-width="2">
+                    <circle cx="9" cy="21" r="1"></circle>
+                    <circle cx="20" cy="21" r="1"></circle>
+                    <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="image-wrapper">
+              <img src="../src/assets/img/tide1.png" alt="Товар" class="product-image">
+              <button class="wishlist-btn" aria-label="Добавить в избранное">
+                <img class="heart-btn" src="../src/assets/img/heart-act.png" alt="">
+              </button>
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Стиральный порошок Tide, Color Lenor Touch, автомат, 3 кг</h3>
+              <span class="old-price">245 000 сум</span>
+              <div class="price-row">
+                <span class="current-price">230 000 сум</span>
+                <button class="cart-btn" aria-label="В корзину">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#222" stroke-width="2">
+                    <circle cx="9" cy="21" r="1"></circle>
+                    <circle cx="20" cy="21" r="1"></circle>
+                    <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+
+</html>

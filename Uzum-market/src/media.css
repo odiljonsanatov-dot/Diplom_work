@@ -1,0 +1,232 @@
+@media(max-width:1220px) {
+  .user-nav {
+    display: none;
+  }
+}
+
+@media screen and (max-width: 430px) {
+  .header {
+    padding: 10px 4%;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .logo img {
+    height: 22px;
+  }
+
+  .catalog-btn {
+    padding: 6px 12px;
+    font-size: 13px;
+  }
+
+  .search-wrapper {
+    order: 3;
+    width: 100%;
+    padding: 0 !important;
+    margin-top: 5px;
+  }
+
+  .search-container {
+    width: 100% !important;
+    height: 38px;
+    margin: 0 !important;
+  }
+
+  .search-container input {
+    font-size: 13px;
+  }
+
+  .user-nav {
+    gap: 12px;
+  }
+
+  .user-nav a {
+    font-size: 12px;
+  }
+
+  .box {
+    margin-left: 0 !important;
+    margin-top: 20px !important;
+    padding: 0 15px;
+  }
+
+  .box h1 {
+    font-size: 22px;
+    text-align: center;
+    margin-bottom: 5px;
+  }
+
+  .favorites-container {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 10px !important;
+    padding: 10px !important;
+  }
+
+  .product-card {
+    padding: 8px !important;
+    margin: 0 !important;
+    border-radius: 8px;
+  }
+
+  .product-card .product-image {
+    height: 130px !important;
+  }
+
+  .product-card .product-name {
+    font-size: 11px !important;
+    line-height: 1.2;
+    height: 28px;
+    overflow: hidden;
+  }
+
+  .product-card .current-price {
+    font-size: 13px !important;
+  }
+
+  .product-section .products-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 10px !important;
+    padding: 0 5px;
+  }
+
+  .product-card-section {
+    flex-direction: column;
+    gap: 20px;
+  }
+}
+
+@media screen and (min-width: 431px) and (max-width: 768px) {
+  .header {
+    padding: 12px 4%;
+  }
+
+  .search-container {
+    width: 260px !important;
+    margin: 0 10px !important;
+    height: 38px;
+  }
+
+  .box {
+    margin-left: 20px !important;
+    margin-top: 30px !important;
+    padding: 0 10px;
+  }
+
+  .box h1 {
+    font-size: 26px;
+  }
+
+  .favorites-container {
+    grid-template-columns: repeat(3, 1fr) !important;
+    gap: 15px !important;
+    padding: 15px !important;
+  }
+
+  .product-card {
+    padding: 12px !important;
+    margin: 0 !important;
+  }
+
+  .product-card .product-image {
+    height: 160px !important;
+  }
+
+  .product-card .product-name {
+    font-size: 13px !important;
+    height: 34px;
+  }
+
+  .product-section .products-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 12px !important;
+  }
+
+  .product-card-section {
+    flex-direction: column;
+    gap: 24px;
+  }
+}
+
+@media (max-width: 868px) {
+  .product-card-section {
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .product-gallery-container {
+    width: 100%;
+  }
+}
+
+@media screen and (min-width: 769px) and (max-width: 1024px) {
+  .header {
+    padding: 15px 4%;
+  }
+
+  .search-container {
+    width: 420px !important;
+    margin: 0 15px !important;
+  }
+
+  .box {
+    margin-left: 30px !important;
+    margin-top: 40px !important;
+  }
+
+  .favorites-container {
+    grid-template-columns: repeat(4, 1fr) !important;
+    gap: 16px !important;
+    padding: 20px !important;
+  }
+
+  .product-card .product-image {
+    height: 180px !important;
+  }
+
+  .product-card .product-name {
+    font-size: 14px !important;
+    height: 36px;
+  }
+
+  .product-section .products-grid {
+    grid-template-columns: repeat(4, 1fr) !important;
+    gap: 14px;
+  }
+}
+
+@media screen and (min-width: 1025px) and (max-width: 1110px) {
+  .header {
+    padding: 15px 5%;
+  }
+
+  .search-container {
+    width: 460px !important;
+    margin: 0 15px !important;
+  }
+
+  .box {
+    margin-left: 40px !important;
+    margin-top: 50px !important;
+  }
+
+  .favorites-container {
+    grid-template-columns: repeat(4, 1fr) !important;
+    gap: 18px !important;
+    padding: 20px !important;
+  }
+
+  .product-card .product-image {
+    height: 190px !important;
+  }
+
+  .product-card .product-name {
+    font-size: 14px !important;
+    height: 36px;
+  }
+
+  .product-section .products-grid {
+    grid-template-columns: repeat(4, 1fr) !important;
+    gap: 16px;
+  }
+}

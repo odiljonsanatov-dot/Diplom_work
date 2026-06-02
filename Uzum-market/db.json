@@ -1,0 +1,13 @@
+{
+  "favorite": {
+    "product": "tide",
+    "price": "230,000 сум"
+  },
+  "favorite_list": [
+    {
+      "name" : "",
+      "price" : "",
+      "product" : ""
+    }
+  ]
+}

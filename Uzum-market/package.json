@@ -1,0 +1,26 @@
+{
+  "name": "uzum-market",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "i": "^0.3.7",
+    "json-server": "^1.0.0-beta.15",
+    "vite": "^8.0.10"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "node-fetch": "^3.3.2",
+    "swiper": "^12.1.4"
+  },
+  "description": "",
+  "main": "index.js",
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
